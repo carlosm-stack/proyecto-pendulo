@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto</title>
+    <link rel="stylesheet" href="./css/estilos.css">
+</head>
+<body>
+<h1>Simulación del Péndulo</h1>
+
+  <div class="contenedor">
+    <canvas id="canvas" width="500" height="400"></canvas>
+
+    <div class="panel">
+      <label>Longitud (m):</label>
+      <input id="L" type="number" value="1" step="0.1"><br>
+
+      <label>Masa (kg):</label>
+      <input id="m" type="number" value="1" step="0.1"><br>
+
+      <label>Ángulo inicial (grados):</label>
+      <input id="theta0" type="number" value="30" step="1"><br>
+
+      <label>Fricción:</label>
+      <input id="friccion" type="number" value="0.01" step="0.01"><br><br>
+
+      <button id="btnIniciar">Iniciar Simulación</button>
+      <button id="btnDetener">Detener</button>
+      <button id="btnReanudar">Reanudar</button>
+      <button id="btnReiniciar">Reiniciar</button>
+      <button id="btnGuardar">Guardar Datos</button>
+    </div>
+  </div>
+    <h2>Gráfica de Energías</h2>
+    <canvas id="graficaE" width="600" height="300"></canvas>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="./js/simulacion.js"></script>
+    <script src="./js/energia.js"></script>
+    <script src="./js/graficas.js"></script>
+
+
+</body>
+</html>

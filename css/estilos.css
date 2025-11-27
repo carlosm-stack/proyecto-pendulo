@@ -1,0 +1,120 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0a0f1f, #0d1230, #11183d);
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    color: #e8ecff;
+}
+
+h1, h2 {
+    margin-bottom: 15px;
+    color: #7ab8ff; /* Azul neón suave */
+    text-shadow: 0 0 8px #3da0ff;
+}
+
+/* ============================
+   CONTENEDOR PRINCIPAL
+============================ */
+.contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+    margin-top: 20px;
+    flex-wrap: wrap; /* RESPONSIVE */
+}
+
+/* ============================
+   CANVAS DE SIMULACIÓN
+============================ */
+#canvas {
+    background: #0f1b33;
+    border: 2px solid #3da0ff;
+    border-radius: 12px;
+    box-shadow: 0 0 12px #3da0ff;
+}
+
+/* ============================
+   PANEL DE CONTROLES
+============================ */
+.panel {
+    background: #0c1428;
+    padding: 15px;
+    border-radius: 12px;
+    width: 250px;
+    box-shadow: 0 0 15px rgba(61,160,255,0.5);
+    border: 1px solid #3da0ff;
+    text-align: left;
+}
+
+.panel label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+    color: #b7d9ff;
+}
+
+.panel input {
+    width: 100%;
+    padding: 7px;
+    margin-top: 5px;
+    border-radius: 5px;
+    background: #0f1a30;
+    color: #e8f0ff;
+    border: 1px solid #3da0ff;
+    box-shadow: 0 0 6px #3da0ff;
+}
+
+/* ============================
+   BOTONES
+============================ */
+button {
+    width: 100%;
+    margin-top: 12px;
+    padding: 10px;
+    background: #3da0ff;
+    color: #ffffff;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.25s;
+    box-shadow: 0 0 10px #3da0ff;
+}
+
+button:hover {
+    background: #5ab4ff;
+    box-shadow: 0 0 16px #5ab4ff;
+}
+
+/* ============================
+   GRÁFICA CENTRADA
+============================ */
+#graficaE {
+    margin: 20px auto;
+    display: block;
+    background: #0f1b33;
+    padding: 10px;
+    border-radius: 12px;
+    border: 2px solid #3da0ff;
+    box-shadow: 0 0 12px #3da0ff;
+}
+
+/* ============================
+   RESPONSIVE PARA CELULARES
+============================ */
+@media (max-width: 768px) {
+    .contenedor {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .panel {
+        width: 90%;
+    }
+
+    #graficaE {
+        width: 95% !important;
+    }
+}
